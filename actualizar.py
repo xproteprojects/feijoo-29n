@@ -228,6 +228,10 @@ def etiquetar(noticias):
 
 
 # ---------- Portada ----------
+# Comillas de cualquier tipo; el apóstrofo de «d'Esquerra» no cuenta
+CITA = re.compile(r"[\"“”«»‘]|(?<!\w)'")
+
+
 def elegir_portada(noticias, grupos):
     pos = {m[0]: m[1] for m in MEDIOS}
     ultima = max(momento(n) for n in noticias)
@@ -237,9 +241,11 @@ def elegir_portada(noticias, grupos):
         ps = [pos[m] for m in {n["m"] for n in g if reciente(n)} if m in pos]
         return (len(ps) + ((max(ps) - min(ps)) / 2 if ps else 0), max(momento(n) for n in g))
 
-    tema = max(grupos, key=nota)
-    # titular del medio más centrado; entre iguales, el más corto
-    principal = min(tema, key=lambda n: (abs(pos.get(n["m"], 5) - 2), len(n["t"])))
+    # En grande, una frase entrecomillada parecería opinión de la página: se busca un tema con algún titular sin citas
+    sin_cita = [g for g in grupos if any(not CITA.search(n["t"]) for n in g)]
+    tema = max(sin_cita or grupos, key=nota)
+    # titular sin citas del medio más centrado; entre iguales, el más corto
+    principal = min(tema, key=lambda n: (bool(CITA.search(n["t"])), abs(pos.get(n["m"], 5) - 2), len(n["t"])))
     otros = list(dict.fromkeys(n["m"] for n in tema if n["m"] != principal["m"]))
 
     dicen, usados = [], {principal["m"]}
