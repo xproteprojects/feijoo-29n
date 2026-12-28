@@ -1,0 +1,37 @@
+{
+ "votesAt": "28 dic",
+ "votes": [
+  {"p": "PP", "n": 133, "s": "si"},
+  {"p": "Vox", "n": 52, "s": "si"},
+  {"p": "UPN", "n": 1, "s": "si"},
+  {"p": "PSOE", "n": 117, "s": "no"},
+  {"p": "Frente Amplio", "n": 10, "s": "no"},
+  {"p": "Junts", "n": 5, "s": "no"},
+  {"p": "PNV", "n": 3, "s": "no"},
+  {"p": "Compromís", "n": 3, "s": "no"},
+  {"p": "BNG", "n": 2, "s": "no"},
+  {"p": "ERC", "n": 11, "s": "nd"},
+  {"p": "EH Bildu", "n": 7, "s": "nd"},
+  {"p": "Adelante Andalucía", "n": 4, "s": "nd"},
+  {"p": "CC y Primero Canarias", "n": 2, "s": "nd"}
+ ],
+ "timeline": [
+  {"date": "jul 2023", "title": "Primer intento", "text": "Feijóo gana las generales de 2023 pero no logra la investidura."},
+  {"date": "2 nov", "title": "Candidaturas proclamadas", "text": "Se proclaman las listas del PP y se publican en el BOE al día siguiente."},
+  {"date": "10 nov", "title": "Programa electoral", "text": "«La Reconstrucción Nacional»: 249 medidas en cuatro ejes."},
+  {"date": "12 nov", "title": "Arranque en Badalona", "text": "Feijóo abre la campaña junto a Albiol, buscando escaños en Cataluña."},
+  {"date": "13–27 nov", "title": "Campaña electoral", "text": "Quince días de campaña oficial y jornada de reflexión el 28."},
+  {"date": "29 nov", "title": "Jornada electoral", "text": "El PP es primera fuerza; con Vox supera la mayoría absoluta según el recuento provisional."},
+  {"date": "30 nov", "title": "Declaración de Feijóo", "text": "Promete «gestión, seriedad y trabajo» y gobernar para todos. Pide «respeto» y «pasar página» tras la dimisión de Sánchez."},
+  {"date": "30 nov", "title": "Primeros contactos con Vox", "text": "Abascal habla con Feijóo y espera negociar pronto; el PP ve un gobierno para enero. El PNV propone que el PSOE se abstenga en la investidura, y los socialistas lo rechazan."},
+  {"date": "1 dic", "title": "Reunión de la cúpula del PP", "text": "Feijóo reúne a la dirección del PP, con Aznar y Rajoy invitados, para diseñar la «reconstrucción» y trazar la estrategia de gobierno."},
+  {"date": "4–7 dic", "title": "Escrutinio oficial", "text": "Las juntas electorales provinciales hacen el escrutinio general, con el voto de los residentes en el extranjero, y proclaman a los electos."},
+  {"date": "9 dic", "title": "Fijada la reunión del traspaso", "text": "Se confirma que Sánchez y Feijóo se reunirán el lunes 14 de diciembre en Moncloa para iniciar el traspaso de poderes."},
+  {"date": "14 dic", "title": "Reunión Sánchez–Feijóo en Moncloa", "text": "Primer encuentro para abordar el traspaso de poderes."},
+  {"date": "23 dic", "title": "Constitución de las Cortes", "text": "Cayetana Álvarez de Toledo (PP) es elegida presidenta del Congreso con 186 votos, de PP, Vox y UPN. Pedro Rollán (PP) es reelegido presidente del Senado."},
+  {"date": "28 dic", "title": "Primer día de consultas del Rey", "text": "UPN avanza su apoyo a Feijóo; PNV y Compromís lo rechazan y CC condiciona su voto. Los minoritarios descartan «cheques en blanco»."},
+  {"date": "29 dic", "title": "Fin de las consultas del Rey", "text": "Según Europa Press, el Rey cierra las consultas y se prevé que designe a Feijóo como candidato."},
+  {"date": "11–13 ene", "title": "Posible debate de investidura", "text": "PP y Vox negocian la fecha y el reparto de poder."}
+ ],
+ "seats": {"pp": 132, "psoe": 117, "vox": 52, "otros": 49, "note": "Reparto tras el escrutinio general (4–7 dic), con el voto exterior, según Pactómetro y Politicheck; sin contrastar con el BOE. El último escaño de A Coruña pasó del BNG al PSOE. Algunos medios dan 134 al PP porque le suman los 2 de la lista UPN-PP, aquí en Resto."}
+}
