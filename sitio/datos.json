@@ -1,6 +1,141 @@
 {
- "updated": "30 dic 2026, 23:10",
+ "updated": "31 dic 2026, 15:38",
  "news": [
+  {
+   "f": "despues",
+   "t": "Azcón elige dos símbolos de Aragón para pedir a Feijóo una financiación autonómica más justa",
+   "m": "ABC",
+   "d": "31 dic",
+   "u": "https://www.abc.es/espana/aragon/azcon-elige-dos-simbolos-aragon-pedir-feijoo-20261231140028-nt.html",
+   "e": "",
+   "ts": "2026-12-31T13:46+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Llorca anuncia en su discurso de fin de año que reclamará a Feijóo «agua y financiación»",
+   "m": "ABC",
+   "d": "31 dic",
+   "u": "https://www.abc.es/espana/comunidad-valenciana/llorca-anuncia-discurso-fin-ano-reclamara-feijoo-20261231141141-nt.html",
+   "e": "",
+   "ts": "2026-12-31T13:45+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
+   "m": "El Mundo",
+   "d": "31 dic",
+   "u": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
+   "e": "",
+   "ts": "2026-12-31T13:16+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Pérez Pérez Llorca seguirá reivindicando al Gobierno de Feijóo el agua, la financiación y las infraestructuras que necesita la Comunidad Valenciana",
+   "m": "El Debate",
+   "d": "31 dic",
+   "u": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/perez-perez-llorca-seguira-reivindicando-gobierno-feijoo-agua-financiacion-infraestructuras-necesita-comunidad-valenciana_496874.html",
+   "e": "",
+   "ts": "2026-12-31T13:10+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Compromís tampoco acudirá a la ronda de Feijóo y le acusa de querer ocultar que \"lo tiene todo arreglado\" con Vox",
+   "m": "Europa Press",
+   "d": "31 dic",
+   "u": "https://www.europapress.es/nacional/noticia-compromis-tampoco-acudira-ronda-feijoo-le-acusa-querer-ocultar-tiene-todo-arreglado-vox-20261231140955.html",
+   "e": "",
+   "ts": "2026-12-31T13:09+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura de la que excluye a Bildu",
+   "m": "ABC",
+   "d": "31 dic",
+   "u": "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html",
+   "e": "Enero, ronda, contactos, investidura",
+   "ts": "2026-12-31T13:00+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "El mando único para Ceuta termina como empezó: Vivas pide a Feijóo retornar a todos los migrantes y Torres recuerda que \"hay que respetar unas leyes\"",
+   "m": "LaSexta",
+   "d": "31 dic",
+   "u": "https://www.lasexta.com/noticias/nacional/mando-unico-ceuta-termina-como-empezo-vivas-pide-feijoo-retornar-todos-migrantes-torres-recuerda-que-hay-que-respetar-leyes_202612316b364d04182d56027dbe352b.html",
+   "e": "",
+   "ts": "2026-12-31T12:39+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "El PSOE acudirá a la ronda de Feijóo, pero critica las negociaciones \"en la oscuridad\" con Vox: \"¿De qué quiere hablar?\"",
+   "m": "LaSexta",
+   "d": "31 dic",
+   "u": "https://www.lasexta.com/noticias/nacional/psoe-acudira-ronda-feijoo-pero-critica-negociaciones-oscuridad-vox-que-quiere-hablar_202612316b364a70182d56027dbe328e.html",
+   "e": "PSOE, acudirá, ronda, Vox",
+   "ts": "2026-12-31T12:28+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
+   "m": "20 Minutos",
+   "d": "31 dic",
+   "u": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
+   "e": "PSOE, acudirá, ronda, Vox",
+   "ts": "2026-12-31T12:23+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "ERC, BNG y Compromís no irán a la ronda de Feijóo y Rufián critica que se excluya a Bildu: \"Mal empiezan\"",
+   "m": "20 Minutos",
+   "d": "31 dic",
+   "u": "https://www.20minutos.es/nacional/rufian-critica-que-bildu-no-forme-parte-ronda-contactos-feijoo-afirma-que-erc-tampoco-ira-mal-empiezan_7079476_0.html",
+   "e": "",
+   "ts": "2026-12-31T12:12+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+   "m": "elDiario.es",
+   "d": "31 dic",
+   "u": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+   "e": "PSOE, acudirá, ronda, Vox",
+   "ts": "2026-12-31T12:04+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "ERC no acudirá a la ronda de consultas de Feijóo por el veto a Bildu: \"Ningún partido debería aceptarlo\"",
+   "m": "Europa Press",
+   "d": "31 dic",
+   "u": "https://www.europapress.es/nacional/noticia-erc-no-acudira-ronda-consultas-feijoo-veto-bildu-ningun-partido-deberia-aceptarlo-20261231125732.html",
+   "e": "",
+   "ts": "2026-12-31T11:57+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "El PSOE acudirá a la ronda de Feijóo pero se pregunta de qué hablarán si se desconoce el acuerdo con Vox",
+   "m": "Europa Press",
+   "d": "31 dic",
+   "u": "https://www.europapress.es/nacional/noticia-psoe-acudira-ronda-feijoo-pregunta-hablaran-si-desconoce-acuerdo-vox-20261231124552.html",
+   "e": "PSOE, acudirá, ronda, Vox",
+   "ts": "2026-12-31T11:45+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "ERC se suma al BNG y anuncia que no irá a la ronda de Feijóo por vetar a Bildu: \"Es plenamente democrática\"",
+   "m": "LaSexta",
+   "d": "31 dic",
+   "u": "https://www.lasexta.com/noticias/nacional/erc-suma-bng-anuncia-que-ira-ronda-feijoo-vetar-bildu-plenamente-democratica_202612316b363d44e379b114e4e9c691.html",
+   "e": "",
+   "ts": "2026-12-31T11:32+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios, salvo Bildu, de cara a la investidura el 7 de enero",
+   "m": "El HuffPost",
+   "d": "31 dic",
+   "u": "https://www.huffingtonpost.es/politica/feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-7-enero-f202612.html",
+   "e": "Enero, ronda, contactos, investidura",
+   "ts": "2026-12-31T09:05+00:00"
+  },
   {
    "f": "despues",
    "t": "Armengol citará a los líderes territoriales del PSOE para cerrar el calendario orgánico en cuanto Feijóo sea presidente",
@@ -205,7 +340,7 @@
    "m": "El Debate",
    "d": "30 dic",
    "u": "https://www.eldebate.com/espana/20261230/asi-funciona-debate-investidura-espana-fases-mayorias-ocurre-no-hay-acuerdo-cnsm_496618.html",
-   "e": "Funciona, debate, investidura",
+   "e": "",
    "ts": "2026-12-30T11:15+00:00"
   },
   {
@@ -225,7 +360,9 @@
    "u": "https://www.lavanguardia.com/politica/20261230/11719329/gobierno-funciones-acusa-pp-vox-negociar-forma-clandestina.html",
    "e": "Acusa, PP, Vox, negociar",
    "ts": "2026-12-30T09:06+00:00"
-  },
+  }
+ ],
+ "archive": [
   {
    "f": "despues",
    "t": "Elma Saiz afirma que las divergencias entre PP y Vox sobre el ataque a Cuba revelan la \"falta de liderazgo\" de Feijóo",
@@ -360,9 +497,7 @@
    "u": "https://www.europapress.es/nacional/noticia-psoe-preve-sea-patxi-lopez-quien-interrogue-feijoo-sesiones-control-congreso-20261229185422.html",
    "e": "",
    "ts": "2026-12-29T17:54+00:00"
-  }
- ],
- "archive": [
+  },
   {
    "f": "despues",
    "t": "PP y Vox modifican la Ley del Mar Menor para adaptar las multas a la norma estatal con hasta 4.000€ de reducción",
@@ -1541,42 +1676,41 @@
    "e": ""
   }
  ],
- "checkedAt": "2026-12-30T22:10:41+00:00",
+ "checkedAt": "2026-12-31T14:38:22+00:00",
  "portada": {
-  "t": "Armengol citará a los líderes territoriales del PSOE para cerrar el calendario orgánico en cuanto Feijóo sea presidente",
-  "m": "elDiario.es",
-  "u": "https://www.eldiario.es/politica/armengol-citara-lideres-territoriales-psoe-cerrar-calendario-organico-feijoo-sea-presidente_1_13766679.html",
-  "otros": [],
+  "t": "El PSOE acudirá a la ronda de Feijóo pero se pregunta de qué hablarán si se desconoce el acuerdo con Vox",
+  "m": "Europa Press",
+  "u": "https://www.europapress.es/nacional/noticia-psoe-acudira-ronda-feijoo-pregunta-hablaran-si-desconoce-acuerdo-vox-20261231124552.html",
+  "otros": [
+   "LaSexta",
+   "20 Minutos",
+   "elDiario.es"
+  ],
   "dicen": [
    {
-    "m": "El HuffPost",
-    "u": "https://www.huffingtonpost.es/virales/esta-imagen-felipe-vi-zarzuela-analizada-expertos-detalle-f202612.html",
-    "x": "Esta imagen de Felipe VI en Zarzuela es analizada por expertos por lo que hay justo detrás: \"Todo comunica\""
-   },
-   {
     "m": "LaSexta",
-    "u": "https://www.lasexta.com/noticias/nacional/avanza-cuenta-atras-debate-investidura-feijoo-saber-habra-gobierno-vox_202612306b350ae4ca3ee244ee1035e1.html",
-    "x": "Avanza la cuenta atrás para el debate de investidura de Feijóo sin saber si habrá gobierno con o sin Vox"
+    "u": "https://www.lasexta.com/noticias/nacional/psoe-acudira-ronda-feijoo-pero-critica-negociaciones-oscuridad-vox-que-quiere-hablar_202612316b364a70182d56027dbe328e.html",
+    "x": "El PSOE acudirá a la ronda de Feijóo, pero critica las negociaciones \"en la oscuridad\" con Vox: \"¿De qué quiere hablar?\""
    },
    {
-    "m": "Libertad Digital",
-    "u": "https://www.libertaddigital.com/espana/politica/2026-12-30/pablo-planas-feijoo-y-abascal-no-son-sanchez-y-puigdemont-7511351/",
-    "x": "Feijóo y Abascal no son Sánchez y Puigdemont"
+    "m": "elDiario.es",
+    "u": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+    "x": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan"
    },
    {
-    "m": "El Debate",
-    "u": "https://www.eldebate.com/espana/baleares/20261230/independentismo-mallorquin-agita-fantasma-paisos-catalans-entre-proclamas-contra-psoe-pp-vox_496694.html",
-    "x": "El independentismo mallorquín agita el fantasma de los ‘Països Catalans’ entre proclamas contra PSOE, PP y Vox"
+    "m": "ABC",
+    "u": "https://www.abc.es/espana/aragon/azcon-elige-dos-simbolos-aragon-pedir-feijoo-20261231140028-nt.html",
+    "x": "Azcón elige dos símbolos de Aragón para pedir a Feijóo una financiación autonómica más justa"
    },
    {
-    "m": "Europa Press",
-    "u": "https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html",
-    "x": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura y celebra que haya nuevo gobierno \"pronto\""
+    "m": "El Mundo",
+    "u": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
+    "x": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\""
    },
    {
-    "m": "La Vanguardia",
-    "u": "https://www.lavanguardia.com/politica/20261230/11719304/alvarez-toledo-insiste-castellano-dignificar-camara-armengol-advierte-feijoo.html",
-    "x": "Álvarez de Toledo insiste en el uso del castellano para “dignificar la Cámara” y Armengol advierte a Feijóo"
+    "m": "20 Minutos",
+    "u": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
+    "x": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox"
    }
   ]
  }
