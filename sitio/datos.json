@@ -1,13 +1,94 @@
 {
- "updated": "1 ene 2027, 16:02",
+ "updated": "1 ene 2027, 23:18",
  "news": [
+  {
+   "f": "despues",
+   "t": "La inmigración preocupa más a los votantes de PP y Vox que el acceso a la vivienda",
+   "m": "El Mundo",
+   "d": "1 ene",
+   "u": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html",
+   "e": "",
+   "ts": "2027-01-01T21:43+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Más del 85% de los votantes de PP y Vox confían en Álvarez de Toledo para presidir el Congreso",
+   "m": "El Mundo",
+   "d": "1 ene",
+   "u": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html",
+   "e": "",
+   "ts": "2027-01-01T21:41+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Los progresistas del Poder Judicial temen que Feijóo impulse una reforma que les deje fuera de los nombramientos del Supremo",
+   "m": "elDiario.es",
+   "d": "1 ene",
+   "u": "https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html",
+   "e": "",
+   "ts": "2027-01-01T20:54+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "La agenda internacional de Feijóo: de recuperar la \"confianza y respeto\" de Trump a consejos europeos y citas clave con países como Marruecos o Ucrania",
+   "m": "LaSexta",
+   "d": "1 ene",
+   "u": "https://www.lasexta.com/noticias/nacional/agenda-internacional-feijoo-recuperar-confianza-respeto-trump-consejos-europeos-citas-clave-paises-como-marruecos-ucrania_202701016b37f4b1ca3ee244ee129d38.html",
+   "e": "Agenda, internacional, Trump, europeos",
+   "ts": "2027-01-01T18:47+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán",
+   "m": "La Vanguardia",
+   "d": "1 ene",
+   "u": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
+   "e": "",
+   "ts": "2027-01-01T17:42+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13",
+   "m": "20 Minutos",
+   "d": "1 ene",
+   "u": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+   "e": "Congreso, investir, constitución, grupos",
+   "ts": "2027-01-01T15:09+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "El PP estimula el optimismo en Año Nuevo con un Feijóo de estilo anime que promete desde Moncloa 'cumplir cada promesa'",
+   "m": "El Español",
+   "d": "1 ene",
+   "u": "https://www.elespanol.com/espana/politica/20270101/pp-estimula-optimismo-ano-nuevo-video-estilo-anime-feijoo-promete-cumplir-promesa/1003744513518_0.html",
+   "e": "PP, estilo, anime, Moncloa",
+   "ts": "2027-01-01T15:03+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Con el Papa, Ayuso, Morante o jugando al balonmano: Feijóo publica una recopilación de fotos para despedir 2026",
+   "m": "El Debate",
+   "d": "1 ene",
+   "u": "https://www.eldebate.com/espana/20270101/papa-ayuso-morante-jugando-balonmano-feijoo-publica-recopilacion-fotos-despedir-2026_497121.html",
+   "e": "",
+   "ts": "2027-01-01T09:58+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Junts tampoco se reunirá con Feijóo y alega que defiende los derechos nacionales de Cataluña y la lengua",
+   "m": "El Debate",
+   "d": "1 ene",
+   "u": "https://www.eldebate.com/espana/20270101/junts-tampoco-reunira-feijoo-alega-defiende-derechos-nacionales-cataluna-lengua_497101.html",
+   "e": "",
+   "ts": "2027-01-01T08:20+00:00"
+  },
   {
    "f": "despues",
    "t": "La agenda internacional que espera a Feijóo: 10 cumbres europeas, cita con Trump y visitas a Rabat, Lisboa y París",
    "m": "El Español",
    "d": "1 ene",
    "u": "https://www.elespanol.com/espana/politica/20270101/agenda-internacional-espera-feijoo-cumbres-europeas-cita-trump-visitas-rabat-lisboa-paris/1003744513489_0.html",
-   "e": "Agenda, espera, cumbres, europeas",
+   "e": "Agenda, internacional, Trump, europeos",
    "ts": "2027-01-01T13:40+00:00"
   },
   {
@@ -43,7 +124,7 @@
    "m": "Europa Press",
    "d": "1 ene",
    "u": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
-   "e": "",
+   "e": "Congreso, investir, constitución, grupos",
    "ts": "2027-01-01T11:29+00:00"
   },
   {
@@ -52,7 +133,7 @@
    "m": "El Debate",
    "d": "1 ene",
    "u": "https://www.eldebate.com/espana/20270101/pp-felicita-2027-video-estilo-anime-feijoo-aparece-moncloa-futuro-escribir_497162.html",
-   "e": "PP, felicita, 2027, futuro",
+   "e": "PP, estilo, anime, Moncloa",
    "ts": "2027-01-01T11:27+00:00"
   },
   {
@@ -61,7 +142,7 @@
    "m": "Europa Press",
    "d": "1 ene",
    "u": "https://www.europapress.es/nacional/noticia-pp-felicita-2027-referencias-ceuta-reivindica-empieza-ano-apasionante-futuro-escribir-20270101113937.html",
-   "e": "PP, felicita, 2027, futuro",
+   "e": "",
    "ts": "2027-01-01T10:39+00:00"
   },
   {
@@ -70,7 +151,7 @@
    "m": "El Debate",
    "d": "1 ene",
    "u": "https://www.eldebate.com/espana/20270101/agenda-exterior-espera-feijoo-diez-cumbres-europeas-marruecos-debut-onu_497128.html",
-   "e": "Agenda, espera, cumbres, europeas",
+   "e": "",
    "ts": "2027-01-01T10:22+00:00"
   },
   {
@@ -97,7 +178,7 @@
    "m": "Europa Press",
    "d": "31 dic",
    "u": "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html",
-   "e": "Ronda, contactos, investidura, enero",
+   "e": "Ronda, contactos, grupos, investidura",
    "ts": "2026-12-31T08:37+00:00"
   },
   {
@@ -106,7 +187,7 @@
    "m": "El Español",
    "d": "31 dic",
    "u": "https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html",
-   "e": "Compromís, BNG, ERC, plantarán",
+   "e": "Acudirán, Compromís, BNG, ERC",
    "ts": "2026-12-31T19:30+00:00"
   },
   {
@@ -151,7 +232,7 @@
    "m": "Europa Press",
    "d": "31 dic",
    "u": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
-   "e": "Compromís, BNG, ERC, plantarán",
+   "e": "Acudirán, Compromís, BNG, ERC",
    "ts": "2026-12-31T17:07+00:00"
   },
   {
@@ -205,7 +286,7 @@
    "m": "20 Minutos",
    "d": "31 dic",
    "u": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-   "e": "Ronda, contactos, investidura, enero",
+   "e": "Ronda, contactos, grupos, investidura",
    "ts": "2026-12-31T08:40+00:00"
   },
   {
@@ -214,7 +295,7 @@
    "m": "La Vanguardia",
    "d": "31 dic",
    "u": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
-   "e": "ERC, BNG, acudirán",
+   "e": "Acudirán, Compromís, BNG, ERC",
    "ts": "2026-12-31T08:30+00:00"
   },
   {
@@ -279,7 +360,9 @@
    "u": "https://www.europapress.es/nacional/noticia-compromis-tampoco-acudira-ronda-feijoo-le-acusa-querer-ocultar-tiene-todo-arreglado-vox-20261231140955.html",
    "e": "Compromís, acudirá, ronda, ocultar",
    "ts": "2026-12-31T13:09+00:00"
-  },
+  }
+ ],
+ "archive": [
   {
    "f": "despues",
    "t": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura de la que excluye a Bildu",
@@ -360,9 +443,7 @@
    "u": "https://www.lasexta.com/noticias/nacional/erc-suma-bng-anuncia-que-ira-ronda-feijoo-vetar-bildu-plenamente-democratica_202612316b363d44e379b114e4e9c691.html",
    "e": "",
    "ts": "2026-12-31T11:32+00:00"
-  }
- ],
- "archive": [
+  },
   {
    "f": "despues",
    "t": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios, salvo Bildu, de cara a la investidura el 7 de enero",
@@ -1910,45 +1991,44 @@
    "e": ""
   }
  ],
- "checkedAt": "2027-01-01T15:02:05+00:00",
+ "checkedAt": "2027-01-01T22:18:05+00:00",
  "portada": {
-  "t": "Frente Amplio decidirá en su próxima Mesa de partidos si acude a la ronda de contactos de Feijóo",
-  "m": "Europa Press",
-  "u": "https://www.europapress.es/nacional/noticia-frente-amplio-decidira-proxima-mesa-partidos-si-acude-ronda-contactos-feijoo-20261231162026.html",
+  "t": "La agenda internacional que espera a Feijóo: 10 cumbres europeas, cita con Trump y visitas a Rabat, Lisboa y París",
+  "m": "El Español",
+  "u": "https://www.elespanol.com/espana/politica/20270101/agenda-internacional-espera-feijoo-cumbres-europeas-cita-trump-visitas-rabat-lisboa-paris/1003744513489_0.html",
   "otros": [
-   "El Español",
-   "20 Minutos"
+   "LaSexta"
   ],
   "dicen": [
    {
-    "m": "El HuffPost",
-    "u": "https://www.huffingtonpost.es/virales/alberto-nunez-feijoo-pasa-nochevieja-canarias-oscar-puente-ve-le-da-ultimano-empezando-ingles-f202701.html",
-    "x": "Alberto Núñez Feijóo pasa la Nochevieja en Canarias, Óscar Puente lo ve y le dedica el último tuit del año: \"Empezando por el inglés\""
-   },
-   {
     "m": "LaSexta",
-    "u": "https://www.lasexta.com/noticias/nacional/insultante-medida-vox-castilla-leon-obligan-victimas-violencia-machista-solicitar-firma-agresor-ayudas-sus-hijos_202612316b369bef187d0d4959c59771.html",
-    "x": "La \"insultante\" medida de PP y Vox en Castilla y León: obligan a víctimas de violencia machista a solicitar la firma de su agresor para las ayudas a sus hijos"
+    "u": "https://www.lasexta.com/noticias/nacional/agenda-internacional-feijoo-recuperar-confianza-respeto-trump-consejos-europeos-citas-clave-paises-como-marruecos-ucrania_202701016b37f4b1ca3ee244ee129d38.html",
+    "x": "La agenda internacional de Feijóo: de recuperar la \"confianza y respeto\" de Trump a consejos europeos y citas clave con países como Marruecos o Ucrania"
    },
    {
-    "m": "El Español",
-    "u": "https://www.elespanol.com/espana/politica/20261231/frente-amplio-abre-puerta-sumarse-planton-feijoo-decidiran-partidos-integran-reunion/1003744512942_0.html",
-    "x": "Frente Amplio abre la puerta a sumarse al plantón a Feijóo: lo decidirán los partidos que lo integran en una reunión"
+    "m": "elDiario.es",
+    "u": "https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html",
+    "x": "Los progresistas del Poder Judicial temen que Feijóo impulse una reforma que les deje fuera de los nombramientos del Supremo"
    },
    {
-    "m": "ABC",
-    "u": "https://www.abc.es/espana/feijoo-hereda-sanchez-pais-institucionalmente-debilitado-20270101010310-nt.html",
-    "x": "Feijóo hereda de Sánchez un país institucionalmente debilitado"
+    "m": "El Mundo",
+    "u": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html",
+    "x": "La inmigración preocupa más a los votantes de PP y Vox que el acceso a la vivienda"
    },
    {
-    "m": "20 Minutos",
-    "u": "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html",
-    "x": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura"
+    "m": "El Debate",
+    "u": "https://www.eldebate.com/espana/20270101/papa-ayuso-morante-jugando-balonmano-feijoo-publica-recopilacion-fotos-despedir-2026_497121.html",
+    "x": "Con el Papa, Ayuso, Morante o jugando al balonmano: Feijóo publica una recopilación de fotos para despedir 2026"
    },
    {
     "m": "La Vanguardia",
-    "u": "https://www.lavanguardia.com/politica/20270101/11715247/sera-ministro-catalan-feijoo.html",
-    "x": "¿Quién será el ministro catalán de Feijóo?"
+    "u": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
+    "x": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán"
+   },
+   {
+    "m": "20 Minutos",
+    "u": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+    "x": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13"
    }
   ]
  }
