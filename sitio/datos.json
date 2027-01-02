@@ -1,6 +1,96 @@
 {
- "updated": "1 ene 2027, 23:18",
+ "updated": "2 ene 2027, 14:49",
  "news": [
+  {
+   "f": "despues",
+   "t": "Feijóo pide “contención” tras el ataque a Irán sin mencionar a Trump, EE UU e Israel",
+   "m": "EL PAÍS",
+   "d": "2 ene",
+   "u": "https://elpais.com/espana/2027-01-02/feijoo-pide-contencion-tras-el-ataque-a-iran-sin-mencionar-a-trump-ee-uu-e-israel.html",
+   "e": "Contención, Irán, escalada, EE",
+   "ts": "2027-01-02T13:46+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Feijóo pide «contención» para «evitar una nueva escalada regional» ante la ofensiva de EE.UU. en Irán",
+   "m": "ABC",
+   "d": "2 ene",
+   "u": "https://www.abc.es/espana/armengol-critica-ofensiva-eeuu-iran-podemos-aceptar-20270102113535-nt.html",
+   "e": "Contención, Irán, escalada, EE",
+   "ts": "2027-01-02T13:17+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para frenar su programa nuclear",
+   "m": "20 Minutos",
+   "d": "2 ene",
+   "u": "https://www.20minutos.es/nacional/feijoo-pide-contencion-tras-los-ataques-iran-una-negociacion-real-para-frenar-su-programa-nuclear_7079757_0.html",
+   "e": "Contención, Irán, negociación, nucleares",
+   "ts": "2027-01-02T11:56+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "PSOE pide a Feijóo saber cuánto \"ideario ultra\" irá al BOE: \"Seremos impecables en las formas e implacables en el fondo\"",
+   "m": "Europa Press",
+   "d": "2 ene",
+   "u": "https://www.europapress.es/nacional/noticia-psoe-pide-feijoo-saber-cuanto-ideario-ultra-ira-boe-seremos-impecables-formas-implacables-fondo-20270102124351.html",
+   "e": "",
+   "ts": "2027-01-02T11:43+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "El PSOE acusa a Feijóo y Abascal de «oscurantismo» y azuza el miedo: «Están encima de la mesa los derechos de los españoles»",
+   "m": "El Debate",
+   "d": "2 ene",
+   "u": "https://www.eldebate.com/espana/20270102/psoe-acusa-feijoo-abascal-oscurantismo-azuza-miedo-estan-encima-mesa-derechos-espanoles_497359.html",
+   "e": "",
+   "ts": "2027-01-02T11:21+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Feijóo pide \"contención\" y una \"negociación\" para que Irán no desarrolle armas nucleares y reabra el estrecho de Ormuz",
+   "m": "El Español",
+   "d": "2 ene",
+   "u": "https://www.elespanol.com/espana/politica/20270102/feijoo-pide-contencion-negociacion-iran-no-desarrolle-armas-nucleares-abra-estrecho-ormuz/1003744513841_0.html",
+   "e": "Contención, Irán, negociación, nucleares",
+   "ts": "2027-01-02T11:17+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Feijóo pide \"contención\" y una \"negociación real\" que impida a Irán tener armas nucleares",
+   "m": "El Mundo",
+   "d": "2 ene",
+   "u": "https://www.elmundo.es/espana/2027/01/02/6b38d53121efa0bd518b457c.html",
+   "e": "Contención, Irán, negociación, nucleares",
+   "ts": "2027-01-02T11:14+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para que el país no posea armas nucleares",
+   "m": "Europa Press",
+   "d": "2 ene",
+   "u": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-ataques-iran-negociacion-real-pais-no-posea-armas-nucleares-20270102120131.html",
+   "e": "Contención, Irán, negociación, nucleares",
+   "ts": "2027-01-02T11:01+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Frente Amplio pide a Feijóo y Abascal defender la legalidad ante la \"guerra ilegal\" de los \"criminales\" Trump y Eisenkot",
+   "m": "Europa Press",
+   "d": "2 ene",
+   "u": "https://www.europapress.es/nacional/noticia-frente-amplio-pide-feijoo-abascal-defender-legalidad-guerra-ilegal-criminales-trump-eisenkot-20270102114044.html",
+   "e": "",
+   "ts": "2027-01-02T10:40+00:00"
+  },
+  {
+   "f": "despues",
+   "t": "Feijóo pide “contención” ante la escalada bélica en Irán",
+   "m": "La Vanguardia",
+   "d": "2 ene",
+   "u": "https://www.lavanguardia.com/politica/20270102/11720888/psoe-cuestiona-escalada-belica-iran-pp-guarda-silencio.html",
+   "e": "Contención, Irán, escalada, EE",
+   "ts": "2027-01-02T10:34+00:00"
+  },
   {
    "f": "despues",
    "t": "La inmigración preocupa más a los votantes de PP y Vox que el acceso a la vivienda",
@@ -178,7 +268,7 @@
    "m": "Europa Press",
    "d": "31 dic",
    "u": "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html",
-   "e": "Ronda, contactos, grupos, investidura",
+   "e": "",
    "ts": "2026-12-31T08:37+00:00"
   },
   {
@@ -187,7 +277,7 @@
    "m": "El Español",
    "d": "31 dic",
    "u": "https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html",
-   "e": "Acudirán, Compromís, BNG, ERC",
+   "e": "Compromís, BNG, ERC, plantarán",
    "ts": "2026-12-31T19:30+00:00"
   },
   {
@@ -232,7 +322,7 @@
    "m": "Europa Press",
    "d": "31 dic",
    "u": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
-   "e": "Acudirán, Compromís, BNG, ERC",
+   "e": "Compromís, BNG, ERC, plantarán",
    "ts": "2026-12-31T17:07+00:00"
   },
   {
@@ -250,7 +340,7 @@
    "m": "El Debate",
    "d": "31 dic",
    "u": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/compromis-no-acudira-ronda-feijoo-ocultar-todo-tiene-arreglado-vox_497048.html",
-   "e": "Compromís, acudirá, ronda, ocultar",
+   "e": "",
    "ts": "2026-12-31T15:46+00:00"
   },
   {
@@ -270,7 +360,9 @@
    "u": "https://www.europapress.es/nacional/noticia-frente-amplio-decidira-proxima-mesa-partidos-si-acude-ronda-contactos-feijoo-20261231162026.html",
    "e": "Frente Amplio, próxima, decidirá",
    "ts": "2026-12-31T15:20+00:00"
-  },
+  }
+ ],
+ "archive": [
   {
    "f": "despues",
    "t": "Feijóo rinde homenaje a los militares en el Líbano al concluir el mandato de FINUL: \"España está orgullosa de vosotros\"",
@@ -360,9 +452,7 @@
    "u": "https://www.europapress.es/nacional/noticia-compromis-tampoco-acudira-ronda-feijoo-le-acusa-querer-ocultar-tiene-todo-arreglado-vox-20261231140955.html",
    "e": "Compromís, acudirá, ronda, ocultar",
    "ts": "2026-12-31T13:09+00:00"
-  }
- ],
- "archive": [
+  },
   {
    "f": "despues",
    "t": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura de la que excluye a Bildu",
@@ -1991,19 +2081,17 @@
    "e": ""
   }
  ],
- "checkedAt": "2027-01-01T22:18:05+00:00",
+ "checkedAt": "2027-01-02T13:49:55+00:00",
  "portada": {
-  "t": "La agenda internacional que espera a Feijóo: 10 cumbres europeas, cita con Trump y visitas a Rabat, Lisboa y París",
-  "m": "El Español",
-  "u": "https://www.elespanol.com/espana/politica/20270101/agenda-internacional-espera-feijoo-cumbres-europeas-cita-trump-visitas-rabat-lisboa-paris/1003744513489_0.html",
-  "otros": [
-   "LaSexta"
-  ],
+  "t": "La inmigración preocupa más a los votantes de PP y Vox que el acceso a la vivienda",
+  "m": "El Mundo",
+  "u": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html",
+  "otros": [],
   "dicen": [
    {
-    "m": "LaSexta",
-    "u": "https://www.lasexta.com/noticias/nacional/agenda-internacional-feijoo-recuperar-confianza-respeto-trump-consejos-europeos-citas-clave-paises-como-marruecos-ucrania_202701016b37f4b1ca3ee244ee129d38.html",
-    "x": "La agenda internacional de Feijóo: de recuperar la \"confianza y respeto\" de Trump a consejos europeos y citas clave con países como Marruecos o Ucrania"
+    "m": "EL PAÍS",
+    "u": "https://elpais.com/espana/2027-01-02/feijoo-pide-contencion-tras-el-ataque-a-iran-sin-mencionar-a-trump-ee-uu-e-israel.html",
+    "x": "Feijóo pide “contención” tras el ataque a Irán sin mencionar a Trump, EE UU e Israel"
    },
    {
     "m": "elDiario.es",
@@ -2011,24 +2099,24 @@
     "x": "Los progresistas del Poder Judicial temen que Feijóo impulse una reforma que les deje fuera de los nombramientos del Supremo"
    },
    {
-    "m": "El Mundo",
-    "u": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html",
-    "x": "La inmigración preocupa más a los votantes de PP y Vox que el acceso a la vivienda"
+    "m": "ABC",
+    "u": "https://www.abc.es/espana/armengol-critica-ofensiva-eeuu-iran-podemos-aceptar-20270102113535-nt.html",
+    "x": "Feijóo pide «contención» para «evitar una nueva escalada regional» ante la ofensiva de EE.UU. en Irán"
    },
    {
     "m": "El Debate",
-    "u": "https://www.eldebate.com/espana/20270101/papa-ayuso-morante-jugando-balonmano-feijoo-publica-recopilacion-fotos-despedir-2026_497121.html",
-    "x": "Con el Papa, Ayuso, Morante o jugando al balonmano: Feijóo publica una recopilación de fotos para despedir 2026"
-   },
-   {
-    "m": "La Vanguardia",
-    "u": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
-    "x": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán"
+    "u": "https://www.eldebate.com/espana/20270102/psoe-acusa-feijoo-abascal-oscurantismo-azuza-miedo-estan-encima-mesa-derechos-espanoles_497359.html",
+    "x": "El PSOE acusa a Feijóo y Abascal de «oscurantismo» y azuza el miedo: «Están encima de la mesa los derechos de los españoles»"
    },
    {
     "m": "20 Minutos",
-    "u": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
-    "x": "La cuenta atrás del Congreso para investir a Feijóo: constitución de los grupos el 4 de enero, consultas de candidato el 7 y voto el 13"
+    "u": "https://www.20minutos.es/nacional/feijoo-pide-contencion-tras-los-ataques-iran-una-negociacion-real-para-frenar-su-programa-nuclear_7079757_0.html",
+    "x": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para frenar su programa nuclear"
+   },
+   {
+    "m": "Europa Press",
+    "u": "https://www.europapress.es/nacional/noticia-psoe-pide-feijoo-saber-cuanto-ideario-ultra-ira-boe-seremos-impecables-formas-implacables-fondo-20270102124351.html",
+    "x": "PSOE pide a Feijóo saber cuánto \"ideario ultra\" irá al BOE: \"Seremos impecables en las formas e implacables en el fondo\""
    }
   ]
  }
